@@ -8,7 +8,7 @@ anyhow = "1.0"
 arrow = "55.1"
 async-trait = "0.1"
 axum = { version = "0.8", features = ["macros"] }
-bytes = "1.10"
+bytes = "1.11"
 chrono = { version = "0.4", features = ["serde"] }
 clap = { version = "4", features = ["derive"] }
 criterion = { version = "0.5", features = ["async_tokio"] }
@@ -41,7 +41,7 @@ setsum = "0.7"
 sprs = "0.11"
 tantivy = "0.22.0"
 thiserror = "1.0.69"
-tokio = { version = "1.41", features = ["fs", "macros", "rt-multi-thread", "time", "io-util"] }
+tokio = { version = "1.43", features = ["fs", "macros", "rt-multi-thread", "time", "io-util"] }
 tokio-util = "0.7.12"
 tonic = "0.12"
 tonic-health = "0.12.3"
@@ -103,7 +103,7 @@ indicatif = { version = "0.17.9", features = ["rayon"] }
 proptest = "1.6.0"
 proptest-state-machine = "0.3.1"
 proptest-derive = "0.5.1"
-rand = "0.8.5"
+rand = "0.9.0"
 rand_xorshift = "0.3.0"
 shuttle = "0.7.1"
 tempfile = "3.14.0"
